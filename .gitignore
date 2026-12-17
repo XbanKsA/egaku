@@ -1,0 +1,25 @@
+# Secrets: real API keys live here and are never committed
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / frontend
+node_modules/
+dist/
+
+# Egaku runtime data and downloaded models
+data/
+models/
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+.vscode/
