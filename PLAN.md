@@ -170,7 +170,7 @@ Goal: an empty but working skeleton. You learn uv, FastAPI basics, Vite and the 
 
 - [x] `XbanKsA/egaku` repo created with README, .gitignore and .env.example
 - [x] `uv run` starts FastAPI; `GET /health` returns ok
-- [ ] `npm run dev` starts the React app, which calls `/health` and shows the result
+- [x] `npm run dev` starts the React app, which calls `/health` and shows the result
 - [ ] One pytest test and one Vitest test pass
 - [ ] ruff runs clean
 
