@@ -20,7 +20,7 @@ Egaku v1 teaches algorithms and math. It runs as a web app on Bandar's PC and us
 - One step at a time. No next step until the current one is 100% complete and tested.
 - Every phase has a "Done when…" checklist, agreed before it starts.
 - New ideas that come up mid-step go to the Later list, not into the current step.
-- The AI assistant explains what and why and gives code in small pieces; Bandar types it. The assistant takes over only when Bandar is stuck.
+- The AI assistant explains what and why and gives the code for one whole checklist item at a time; Bandar puts it in himself. The assistant takes over only when Bandar is stuck.
 - A new GitHub repo (`XbanKsA/egaku`). Commit only when Bandar says so; the assistant reminds him at good checkpoints.
 - Must also run on common hardware, not only an RTX 5070.
 

@@ -14,9 +14,10 @@ An AI tutor that teaches algorithms and math at a whiteboard. It answers from th
 
 ## How we work
 
-- Bandar types the code. Explain what and why, then give it in small pieces with the file path. Edit source files yourself only when he asks.
+- Bandar puts the code in himself, in big batches. Cover one whole checklist item per reply: a short explanation of what and why, then every command and every complete file with its path, in order, then how to test it all at the end. Don't split it into tiny steps or wait after each one. This overrides any "one small step at a time" rule in the global GEMINI.md.
+- Explain the important parts of the code after the batch, not line by line. Edit source files yourself only when he asks.
 - When he says he finished a piece, read the actual file and the diff, run the relevant check, and review it. Don't just take "done" as done.
-- One step at a time. A phase is finished only when every item in its "Done when" checklist in `PLAN.md` is tested. Don't start the next phase early.
+- One checklist item at a time. A phase is finished only when every item in its "Done when" checklist in `PLAN.md` is tested. Don't start the next phase early.
 - Review the next phase's checklist with him before starting it.
 - New ideas go to the Later list in `PLAN.md`, not into the current step.
 - Changing a decision in `PLAN.md` needs his approval. Record the change and the reason in `PROGRESS.md`.
