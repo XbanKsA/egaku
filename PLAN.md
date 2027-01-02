@@ -172,7 +172,7 @@ Goal: an empty but working skeleton. You learn uv, FastAPI basics, Vite and the 
 - [x] `uv run` starts FastAPI; `GET /health` returns ok
 - [x] `npm run dev` starts the React app, which calls `/health` and shows the result
 - [x] One pytest test and one Vitest test pass
-- [ ] ruff runs clean
+- [x] ruff runs clean
 
 ### Phase 1: LLM chat baseline
 
